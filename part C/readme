@@ -1,0 +1,15 @@
+19. What surprised you about the messy dataset? Did you expect data to look like this?
+What surprised me most was how many different quality problems showed up together: inconsistent casing in city, category, and status; a dummy test row; and even NULL emails. For a practice dataset I’d expect cleaner values, but this is actually pretty realistic for poorly standardized, manually entered data.
+20. Which cleaning method do you prefer so far — Power Query or SQL? Why?
+I’d prefer SQL for this dataset because the issues are relational and best solved with direct SELECT/UPDATE logic. SQL makes the fixes repeatable, auditable, and easy to run against the live orders table, whereas Power Query is nicer for one-off spreadsheet-style transformations but less direct for database cleanup.
+21. What was the hardest data quality issue to fix? What made it challenging?
+The hardest issue was the inconsistent categorical values across city, category, and status — especially the same real values appearing in different casing plus the junk test row.
+22. Why is it important to DOCUMENT your cleaning steps? How would you explain this to a manager?
+“Documenting cleaning steps is like keeping a recipe for the data. It makes the process transparent, repeatable, and safe. If we need to rebuild the report later, validate results, or show auditors what we changed, we won’t have to reconstruct the work from memory.”
+23. How do you think data cleaning skills will help you in a real job?
+Data cleaning skills are highly practical in a real job because it helps me:
+
+turn messy inputs into reliable outputs
+reduce downstream report errors and bad decisions
+save time by catching issues early instead of debugging later
+make data work more transparent and repeatable

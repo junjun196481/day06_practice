@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "day06",
+            "database": "./Day06_practice.db"
+        }
+    ]
+}

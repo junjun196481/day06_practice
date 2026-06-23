@@ -1,0 +1,79 @@
+-- Question 9: Standardize all city names to proper case
+-- UPDATE statements to fix inconsistent city names
+-- Fix uppercase MAKATI to proper case Makati
+-- UPDATE orders
+-- SET city = 'Makati'
+-- WHERE city = 'MAKATI';
+-- -- Fix lowercase cebu city to proper case Cebu City
+-- UPDATE orders
+-- SET city = 'Cebu City'
+-- WHERE city = 'cebu city';
+-- -- Fix lowercase davao city to proper case Davao City
+-- UPDATE orders
+-- SET city = 'Davao City'
+-- WHERE city = 'davao city';
+-- -- Fix lowercase quezon city to proper case Quezon City
+-- UPDATE orders
+-- SET city = 'Quezon City'
+-- WHERE city = 'quezon city';
+-- results:These four UPDATE statements will fix:
+-- MAKATI → Makati
+-- cebu city → Cebu City
+-- davao city → Davao City
+-- quezon city → Quezon City
+
+-- Question 10: Standardize all category values to proper case
+-- UPDATE statements to fix inconsistent category names
+-- Fix uppercase ACCESSORIES to proper case Accessories
+-- UPDATE orders
+-- SET category = 'Accessories'
+-- WHERE category = 'ACCESSORIES';
+-- -- Fix lowercase accessories to proper case Accessories
+-- UPDATE orders
+-- SET category = 'Accessories'
+-- WHERE category = 'accessories';
+-- -- Fix lowercase electronics to proper case Electronics
+-- UPDATE orders
+-- SET category = 'Electronics'
+-- WHERE category = 'electronics';
+-- -- Fix lowercase storage to proper case Storage
+-- UPDATE orders
+-- SET category = 'Storage'
+-- WHERE category = 'storage';
+-- results: These four UPDATE statements will fix:
+-- ACCESSORIES → Accessories
+-- accessories → Accessories
+-- electronics → Electronics
+-- storage → Storage
+
+-- Question 11: Standardize all status values to proper case
+-- UPDATE statements to fix inconsistent status values
+-- Fix uppercase COMPLETED to proper case Completed
+-- UPDATE orders
+-- SET status = 'Completed'
+-- WHERE status = 'COMPLETED';
+-- -- Fix lowercase completed to proper case Completed
+-- UPDATE orders
+-- SET status = 'Completed'
+-- WHERE status = 'completed';
+-- results: These two UPDATE statements will fix:
+-- COMPLETED → Completed
+-- completed → Completed
+
+-- Question 12: TRIM all customer_name values to remove leading/trailing spaces
+-- UPDATE orders
+-- SET customer_name = TRIM(customer_name);
+-- result: This UPDATE statement will remove all leading and trailing spaces 
+-- from all customer_name values in the orders table.
+
+-- Question 13: Delete the test/junk data row
+-- DELETE FROM orders
+-- WHERE order_id = 26;
+-- results: This will delete the row with order_id 26, which contains the 
+-- test data (city='test', category='test', status='test').
+
+-- Question 14: Handle NULL emails: UPDATE them to 'not.provided@placeholder.com'
+-- UPDATE orders
+-- SET email = 'not.provided@placeholder.com'
+-- WHERE email IS NULL;
+-- results: This will update all 3 rows with NULL email values to 'not.provided@placeholder.com'.

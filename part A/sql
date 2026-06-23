@@ -1,0 +1,41 @@
+-- Question 3: How many rows are in the orders table?
+-- SELECT COUNT(*) as total_rows
+-- FROM orders;
+-- results: 30 rows
+-- Question 4: Use SELECT DISTINCT city to find all unique city values
+-- SELECT DISTINCT city
+-- FROM orders
+-- ORDER BY city;
+-- results: "Makati" vs "MAKATI" - Same city with different cases (title case vs uppercase)
+-- "Cebu City" vs "cebu city" - Same city with different cases (title case vs lowercase)
+-- "Davao City" vs "davao city" - Same city with different cases (title case vs lowercase)
+-- "Quezon City" vs "quezon city" - Same city with different cases (title case vs lowercase)
+-- Question 5: Use SELECT DISTINCT category to find all unique category values
+-- SELECT DISTINCT category
+-- FROM orders
+-- ORDER BY category;
+-- -- results: "Accessories" vs "ACCESSORIES" vs "accessories" - Same category with different cases (title case, uppercase, and lowercase)
+-- "Electronics" vs "electronics" - Same category with different cases (title case vs lowercase)
+-- "Storage" vs "storage" - Same category with different cases (title case vs lowercase)
+-- Question 6: Use SELECT DISTINCT status to find inconsistent status values
+-- SELECT DISTINCT status
+-- FROM orders
+-- ORDER BY status;
+-- results: "Completed" vs "COMPLETED" vs "completed" - Same status with different cases (title case, uppercase, and lowercase)
+-- "Cancelled" - Inconsistent with others; likely should be "Canceled" (American spelling) or standardized with the title case pattern
+-- "Pending" - Properly title-cased, but inconsistent with the mixed case of other entries
+-- Question 7: Find all rows where email IS NULL. How many are there?
+-- SELECT COUNT(*) as null_email_count
+-- FROM orders
+-- WHERE email IS NULL;
+-- results: 3 rows with NULL email values
+-- Question 8: Find the test/junk data row. What is its order_id?
+-- SELECT order_id,
+--     city,
+--     category,
+--     status
+-- FROM orders
+-- WHERE city = 'test'
+--     OR category = 'test'
+--     OR status = 'test';
+--     rersult:The test/junk data row has order_id: 26

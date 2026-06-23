@@ -1,0 +1,33 @@
+-- Question 15: SELECT DISTINCT city FROM orders; — Are all cities properly cased now?
+-- SELECT DISTINCT city
+-- FROM orders
+-- ORDER BY city;
+-- results: No, the cities are not yet properly cased. The database still shows inconsistencies:
+
+-- Current distinct cities:
+
+-- Cagayan de Oro
+-- Cebu City
+-- Davao City
+-- Iloilo City
+-- MAKATI  (should be "Makati")
+-- Makati
+-- Manila
+-- Pasig
+-- Quezon City
+-- cebu city  (should be "Cebu City")
+-- davao city  (should be "Davao City")
+-- quezon city (should be "Quezon City")
+-- 16. SELECT DISTINCT category FROM orders; — Are all categories standardized?
+-- results:No — categories are not standardized. Inconsistencies:
+
+-- Accessories vs ACCESSORIES vs accessories
+-- Electronics vs electronics
+-- Storage vs storage 
+-- 17. SELECT COUNT(*) FROM orders WHERE email IS NULL; — Should be 0.
+
+-- results: the count is 0. All rows now have non-NULL email values.
+-- 18. SELECT COUNT(*) FROM orders; — How many rows remain after deleting junk?
+
+-- SELECT COUNT(*) FROM orders;
+-- result: 1 row The junk row must not have been deleted from the current database.
